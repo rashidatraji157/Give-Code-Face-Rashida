@@ -1,0 +1,22 @@
+START
+INPUT student name
+INPUT Introduction to Computing score
+INPUT Calculus 1 score
+INPUT Foundations of Design and Entreprenuership score
+
+Check if all scores are between 0 and 100
+
+If any score is invalid 
+DISPLAY error message
+ELSE
+    CALCULATE average of the three scores
+    DETERMINE letter grade using grading criteria 
+    DETERMINE pass or fail Status
+    DISPLAY student name 
+    DISPLAY individual scores
+    DISPLAY average 
+    DISPLAY letter grade
+    DISPLAY pass or fail result
+END IF 
+
+STOP 

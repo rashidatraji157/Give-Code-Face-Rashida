@@ -1,0 +1,3 @@
+AI Use Statement
+
+I used ChatGPT as an AI assistant during the development of the front end of this project. It helped me decide which application to use for the front-end development and troubleshoot some difficulties I encountered in Visual Studio Code. It also helped me organize the project files, particularly when uploading and arranging everything on GitHub. I initially experienced some confusion with the setup and organization of the project, so I used ChatGPT for guidance. I reviewed the assistance provided and used it to support my work throughout the development process.

@@ -1,0 +1,23 @@
+digraph GradeChecker{
+    rankdir= TB; 
+    Start [shape=oval, label="start"];
+    Input[shape=parallelogram, label="Enter student name and three scores"];
+    Validate [shape=diamond, label="are all scores between 0 and 100?"];
+    Error[shape=parallelogram, label="Display error message"];
+    Calculate [shape=box, label="calculate average"];
+    Grade [shape=box, label="Determine letter grade"];
+    Status[shape=box, label="Determine pass or fail"];
+    Display[shape=parallelogram, label="Display results"];
+    stop[shape=oval, label="End"];
+    
+    Start-> Input;
+    Input -> Validate;
+    Validate -> Calculate[label="Yes"];
+    Validate -> Errow[label="No"];
+    Error -> Input;
+    Calculate -> Grade;
+    Grade -> Status;
+    Status -> Display;
+    Display -> Stop; 
+ }
+ 
